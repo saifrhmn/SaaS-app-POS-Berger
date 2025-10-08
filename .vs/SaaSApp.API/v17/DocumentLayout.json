@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|d:\\practice\\saasapp\\saasapp\\saasapp.api\\middleware\\tenantmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|solutionrelative:middleware\\tenantmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|d:\\practice\\saasapp\\saasapp\\saasapp.api\\data\\tenantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|solutionrelative:data\\tenantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|d:\\practice\\saasapp\\saasapp\\saasapp.api\\saasapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|solutionrelative:saasapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|d:\\practice\\saasapp\\saasapp\\saasapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|d:\\practice\\saasapp\\saasapp\\saasapp.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|d:\\practice\\saasapp\\saasapp\\saasapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|d:\\practice\\saasapp\\saasapp\\saasapp.api\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|d:\\practice\\saasapp\\saasapp\\saasapp.api\\data\\masterdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F68872F4-1ECE-40BA-8698-7C3B4D0DBBDE}|SaaSApp.API.csproj|solutionrelative:data\\masterdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SaaSApp.API",
+              "DocumentMoniker": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\SaaSApp.API.csproj",
+              "RelativeDocumentMoniker": "SaaSApp.API.csproj",
+              "ToolTip": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\SaaSApp.API.csproj",
+              "RelativeToolTip": "SaaSApp.API.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-05T05:52:41.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T05:50:20.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA4AAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-05T05:50:07.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TenantMiddleware.cs",
+              "DocumentMoniker": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\Middleware\\TenantMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\TenantMiddleware.cs",
+              "ToolTip": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\Middleware\\TenantMiddleware.cs",
+              "RelativeToolTip": "Middleware\\TenantMiddleware.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAIAwwBkAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T05:49:40.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TenantDbContext.cs",
+              "DocumentMoniker": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\Data\\TenantDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\TenantDbContext.cs",
+              "ToolTip": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\Data\\TenantDbContext.cs",
+              "RelativeToolTip": "Data\\TenantDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAUAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T05:46:16.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MasterDbContext.cs",
+              "DocumentMoniker": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\Data\\MasterDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\MasterDbContext.cs",
+              "ToolTip": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\Data\\MasterDbContext.cs",
+              "RelativeToolTip": "Data\\MasterDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T05:46:14.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T05:45:50.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Practice\\SaaSApp\\SaaSApp\\SaaSApp.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T05:44:58.043Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "boZPFEOYXktM02nAIs9YT9laMVW9B8Ot/j5drKi1OLQ=",
+  "Source": "SaaSApp.API",
+  "BasePath": "_content/SaaSApp.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
